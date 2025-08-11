@@ -1,0 +1,15 @@
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:67:6:HAL_MspInit	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:92:6:HAL_CRC_MspInit	2
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:115:6:HAL_CRC_MspDeInit	2
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:137:6:HAL_DMA2D_MspInit	2
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:163:6:HAL_DMA2D_MspDeInit	2
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:188:6:HAL_I2C_MspInit	3
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:235:6:HAL_I2C_MspDeInit	2
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:266:6:HAL_LTDC_MspInit	3
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:384:6:HAL_LTDC_MspDeInit	2
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:453:6:HAL_QSPI_MspInit	2
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:517:6:HAL_QSPI_MspDeInit	2
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:554:6:HAL_SD_MspInit	5
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:658:6:HAL_SD_MspDeInit	2
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:798:6:HAL_SDRAM_MspInit	2
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/Core/Src/stm32f7xx_hal_msp.c:884:6:HAL_SDRAM_MspDeInit	2

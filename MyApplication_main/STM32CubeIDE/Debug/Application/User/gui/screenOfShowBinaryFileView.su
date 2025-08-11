@@ -1,0 +1,14 @@
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	0	static
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	0	static
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	0	static
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.cpp:15:6:virtual void screenOfShowBinaryFileView::tearDownScreen()	0	static
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.cpp:19:6:virtual void screenOfShowBinaryFileView::goToDIRstate()	0	static
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.cpp:29:6:virtual void screenOfShowBinaryFileView::f_nextBytes()	0	static
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.cpp:33:6:virtual void screenOfShowBinaryFileView::f_backBytes()	0	static
+../../TouchGFX/gui/include/gui/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.hpp:11:13:screenOfShowBinaryFileView::~screenOfShowBinaryFileView()	8	static
+../../TouchGFX/gui/include/gui/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.hpp:11:13:virtual screenOfShowBinaryFileView::~screenOfShowBinaryFileView()	8	static
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.cpp:3:1:screenOfShowBinaryFileView::screenOfShowBinaryFileView()	8	static
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.cpp:36:1:cpp)	0	static
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.cpp:36:1:cpp)	0	static
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.cpp:8:6:virtual void screenOfShowBinaryFileView::setupScreen()	8	static
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screenofshowbinaryfile_screen/screenOfShowBinaryFileView.cpp:23:6:virtual void screenOfShowBinaryFileView::newtext(const char*)	8	static

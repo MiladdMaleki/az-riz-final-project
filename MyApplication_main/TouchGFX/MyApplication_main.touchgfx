@@ -1,0 +1,702 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "ScreenDIR",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "Width": 480,
+            "Height": 272,
+            "RelativeFilename": "__generated\\glass_theme_images_backgrounds_480x272_circle_lights.png"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage1",
+            "X": 179,
+            "Y": 90,
+            "Width": 285,
+            "Height": 174,
+            "Filename": "__generated\\clay_theme_images_backgrounds_272x480_burly.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScrollableContainer",
+            "Name": "scrollableContainer_ls_dir",
+            "X": 179,
+            "Y": 90,
+            "Width": 285,
+            "Height": 174,
+            "HorizontalScrollEnabled": true,
+            "VerticalScrollEnabled": true,
+            "ScrollbarsVisibleOnPressed": true,
+            "ScrollbarsAlpha": 255,
+            "Components": []
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "goBackDIR_button",
+            "X": 8,
+            "Y": 56,
+            "Width": 49,
+            "Height": 40,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 49,
+                "Height": 40,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage2",
+            "X": 17,
+            "Y": 62,
+            "Width": 30,
+            "Height": 28,
+            "Filename": "__generated\\icon_theme_images_navigation_arrow_back_50_50_000000.svg.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage3",
+            "X": 8,
+            "Y": 8,
+            "Width": 456,
+            "Height": 33,
+            "Filename": "__generated\\alternate_theme_images_bars_480x272_bottom_floating_action.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pathDIR",
+            "X": 8,
+            "Y": 8,
+            "Width": 456,
+            "Height": 33,
+            "TextId": "__SingleUse_OI7D",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_OBOU",
+              "UseBuffer": true,
+              "BufferSize": 100
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "goBackDIR_button"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "goBackDIR"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerWhen",
+              "ActionCustomTypeName": "Call ScreenDIR gotoScreenShowFile"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "screenOfShowFile"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "Trigger": {
+              "Type": "TriggerWhen",
+              "ActionCustomTypeName": "Call ScreenDIR gotoScreenShowBinaryFile"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "screenOfShowBinaryFile"
+            }
+          }
+        ],
+        "CustomActions": [
+          {
+            "Name": "gotoScreenShowFile"
+          },
+          {
+            "Name": "gotoScreenShowBinaryFile"
+          }
+        ]
+      },
+      {
+        "Name": "screenOfShowBinaryFile",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "Width": 480,
+            "Height": 272,
+            "RelativeFilename": "__generated\\dark_theme_images_backgrounds_480x272_hive.png"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage1",
+            "X": 88,
+            "Y": 11,
+            "Width": 302,
+            "Height": 195,
+            "Filename": "__generated\\clay_theme_images_backgrounds_390x390_stone.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 88,
+            "Y": 11,
+            "Width": 302,
+            "Height": 195,
+            "TextId": "__SingleUse_263A",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_JXPA",
+              "UseBuffer": true,
+              "BufferSize": 1300
+            },
+            "WideTextAction": 4
+          },
+          {
+            "Type": "ScrollableContainer",
+            "Name": "scrollableContainer1",
+            "X": 88,
+            "Y": 11,
+            "Width": 300,
+            "Height": 195,
+            "HorizontalScrollEnabled": true,
+            "VerticalScrollEnabled": true,
+            "ScrollbarsVisibleOnPressed": true,
+            "ScrollbarsAlpha": 255,
+            "Components": [
+              {
+                "Type": "Container",
+                "Name": "container1",
+                "X": 1,
+                "Width": 300,
+                "Height": 195,
+                "Components": []
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "goToDIRScreen",
+            "X": 8,
+            "Y": 22,
+            "Width": 49,
+            "Height": 40,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 49,
+                "Height": 40,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage2",
+            "X": 17,
+            "Y": 28,
+            "Width": 30,
+            "Height": 28,
+            "Filename": "__generated\\icon_theme_images_navigation_arrow_back_50_50_000000.svg.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "nextBytes",
+            "X": 335,
+            "Y": 215,
+            "Width": 92,
+            "Height": 50,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 92,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "backBytes",
+            "X": 41,
+            "Y": 215,
+            "Width": 109,
+            "Height": 50,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 109,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage3_1",
+            "X": 341,
+            "Y": 224,
+            "Width": 80,
+            "Height": 32,
+            "Filename": "__generated\\icon_theme_images_image_navigate_next_50_50_000000.svg.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage3",
+            "X": 57,
+            "Y": 224,
+            "Width": 80,
+            "Height": 32,
+            "Filename": "__generated\\icon_theme_images_navigation_arrow_back_ios_50_50_000000.svg.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "goToDIRScreen"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "goToDIRstate"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerWhen",
+              "ActionCustomTypeName": "Call screenOfShowBinaryFile changeToScreenDIR"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "ScreenDIR"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "nextBytes"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "f_nextBytes"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "backBytes"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "f_backBytes"
+            }
+          }
+        ],
+        "CustomActions": [
+          {
+            "Name": "changeToScreenDIR"
+          }
+        ]
+      },
+      {
+        "Name": "screenOfShowFile",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "Width": 480,
+            "Height": 272,
+            "RelativeFilename": "__generated\\glass_theme_images_backgrounds_480x272_deep_layers.png"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage1",
+            "X": 88,
+            "Y": 11,
+            "Width": 302,
+            "Height": 195,
+            "Filename": "__generated\\clay_theme_images_backgrounds_390x390_stone.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 88,
+            "Y": 11,
+            "Width": 302,
+            "Height": 195,
+            "TextId": "__SingleUse_KSLG",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_IPQE",
+              "UseBuffer": true,
+              "BufferSize": 460
+            },
+            "WideTextAction": 4
+          },
+          {
+            "Type": "ScrollableContainer",
+            "Name": "scrollableContainer1",
+            "X": 88,
+            "Y": 11,
+            "Width": 300,
+            "Height": 195,
+            "HorizontalScrollEnabled": true,
+            "VerticalScrollEnabled": true,
+            "ScrollbarsVisibleOnPressed": true,
+            "ScrollbarsAlpha": 255,
+            "Components": [
+              {
+                "Type": "Container",
+                "Name": "container1",
+                "X": 1,
+                "Width": 300,
+                "Height": 195,
+                "Components": []
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "goToDIRScreen",
+            "X": 8,
+            "Y": 22,
+            "Width": 49,
+            "Height": 40,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 49,
+                "Height": 40,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage2",
+            "X": 17,
+            "Y": 28,
+            "Width": 30,
+            "Height": 28,
+            "Filename": "__generated\\icon_theme_images_navigation_arrow_back_50_50_000000.svg.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "goToDIRScreen"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "goToDIRstate"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerWhen",
+              "ActionCustomTypeName": "Call screenOfShowFile changeToScreenDIR"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "ScreenDIR"
+            }
+          }
+        ],
+        "CustomActions": [
+          {
+            "Name": "changeToScreenDIR"
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [
+      {
+        "Name": "CustomContainerDIR",
+        "X": 107,
+        "Y": 114,
+        "Width": 291,
+        "Height": 55,
+        "Components": [
+          {
+            "Type": "FlexButton",
+            "Name": "flexButton1",
+            "Width": 300,
+            "Height": 55,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 300,
+                "Height": 55,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "backgroud",
+            "X": 8,
+            "Y": 12,
+            "Width": 285,
+            "Height": 28,
+            "Filename": "__generated\\alternate_theme_images_bars_240x240_bottom_floating_dim_light.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "iconOfContainer",
+            "X": 8,
+            "Y": 15,
+            "Width": 25,
+            "Height": 25,
+            "Filename": "txtFileIcon.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "nameOfFileDIR",
+            "X": 33,
+            "Y": 16,
+            "Width": 256,
+            "Height": 27,
+            "TextId": "__SingleUse_1MHG",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_LF97",
+              "UseBuffer": true,
+              "BufferSize": 50
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButton1"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "flexButton_DIRClicked"
+            }
+          }
+        ]
+      }
+    ],
+    "Name": "MyApplication_main",
+    "Resolution": {
+      "Width": 480,
+      "Height": 272
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "ScreenDIR",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 480,
+        "Height": 272
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommand": "make -f ../gcc/Makefile -j8",
+    "FlashTargetCommand": "make -f ../gcc/Makefile flash -j8",
+    "FlashTargetIntCommandOverride": "make -f ../gcc/Makefile intflash -j8",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32F7",
+    "SubFamily": "STM32F7x6",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m7",
+    "ProjectFile": "../STM32F746G_DISCO.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": [
+      "CWRVector",
+      "VectorFonts",
+      "Video"
+    ]
+  },
+  "Version": "4.24.0",
+  "CreatedBy": "4.24.0"
+}

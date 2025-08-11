@@ -1,0 +1,16 @@
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:17:6:virtual void ScreenDIRView::tearDownScreen()	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:69:6:virtual void ScreenDIRView::goBackDIR()	1
+../../TouchGFX/gui/include/gui/screendir_screen/ScreenDIRView.hpp:11:13:ScreenDIRView::~ScreenDIRView()	1
+../../TouchGFX/gui/include/gui/screendir_screen/ScreenDIRView.hpp:11:13:virtual ScreenDIRView::~ScreenDIRView()	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:8:1:ScreenDIRView::ScreenDIRView()	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:22:6:void ScreenDIRView::setPathDIRscreen(const char*)	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:53:6:void ScreenDIRView::setID(int)	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:57:6:void ScreenDIRView::deleteItems()	3
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:64:5:int ScreenDIRView::getSelectedID()	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:72:1:cpp)	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:72:1:cpp)	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:12:6:virtual void ScreenDIRView::setupScreen()	1
+C:/Users/milad/Desktop/az_riz_poj/main/MyApplication_main/TouchGFX/gui/src/screendir_screen/ScreenDIRView.cpp:28:6:void ScreenDIRView::set_lsdir_container_sreen(std::vector<DIR_file_struct>)	7
