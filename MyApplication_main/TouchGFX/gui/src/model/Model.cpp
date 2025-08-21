@@ -19,7 +19,8 @@ enum state{DIRstate,readTXT_FileState,readBinary_FileState};
 state courentState;
 
 //--------------TXT files--------------
-string readedTXTFile_buffer="";
+//string overflow_protector="";//overflow problem cause using strcat and char[]
+
 int flagOnceOpenFile=1;//init 1(file not opened yet)   0(file opened)
 char bufferOfOneLine[24];//23 char +\0 =24
 string  courentFileName="";
@@ -33,15 +34,11 @@ int indexScrolled=0;
 /*
  * every screen has 5 line of 6 bytes     5*6=30bytes
  */
-//every screen have 8 lines
 int cnt_bufferOfBynaryFile=0;
 const int numberOfBytes_in_oneLine=6,numberLines=5;
 constexpr int numberBytesOfOnePage=numberOfBytes_in_oneLine*numberLines;
 uint8_t bufferBytesReadedFromBinaryFile[numberBytesOfOnePage];
-char showHex[7];
 
-
-using namespace std;
 
 Model::Model() : modelListener(0)
 {
@@ -249,14 +246,14 @@ void Model::readTXT_FileState_function()
 
 	 indexScrolled=-1*modelListener->gety()/sizeOfOneLineFont;
 
-     char res[20*23+1]="";
+     string res="";
 	 f_lseek(&file,offsetsOfFile[indexScrolled]);
-     for(int i=0;i<20;i++)
+     for(int i=0;i<30;i++)
      {
   	  if(f_gets(bufferOfOneLine,sizeof(bufferOfOneLine),&file)==NULL)break;
-  	  strcat(res,bufferOfOneLine);
+  	  res+=bufferOfOneLine;
      }
-	 modelListener->newtext(res);
+	 modelListener->newtext(res.c_str());
 }
 
 void Model::readBinary_FileState_function()
@@ -274,7 +271,7 @@ void Model::readBinary_FileState_function()
 	  /*
 	   * every screen has 5 line of 6 bytes     5*6=30bytes
 	   */
-	  char res[20*23+1]="";
+	  string res="";
 	  f_lseek(&file,cnt_bufferOfBynaryFile*(numberBytesOfOnePage));
 	  fres = f_read(&file,bufferBytesReadedFromBinaryFile,numberBytesOfOnePage, &bytesRead);
 	  if(bytesRead==0||fres != FR_OK)
@@ -283,31 +280,29 @@ void Model::readBinary_FileState_function()
 	  }
 	  else
 	  {
-	   bufferOfOneLine[0]='\0';
+	   string bufferLine;
 	   for(UINT i=0;i<bytesRead;i++)
 		 {
-		  if(i%numberOfBytes_in_oneLine==0){
-				 if(bufferOfOneLine[0]!='\0')
-				  {
-				  strcat(res,bufferOfOneLine);
-				  strcat(res,"\n");
-				  bufferOfOneLine[0]='\0';
-				  }
-			  }
+		  if (i % numberOfBytes_in_oneLine == 0 && !bufferLine.empty())
+			 {
+			    res += bufferLine + "\n";
+			    bufferLine.clear();
+			 }
+
 		  if(isprint(bufferBytesReadedFromBinaryFile[i]))
 		  {
-				sprintf(showHex, "%c,", (unsigned int)bufferBytesReadedFromBinaryFile[i]);
+			  bufferLine.push_back((char)bufferBytesReadedFromBinaryFile[i]);
+			  bufferLine.push_back(',');
 		  }
 		  else
 		  {
-			sprintf(showHex, "\\x%02x,", (unsigned int)bufferBytesReadedFromBinaryFile[i]);
+			  char tmp[8];
+			  snprintf(tmp, sizeof(tmp), "\\x%02x,", (unsigned int)bufferBytesReadedFromBinaryFile[i]);
+			  bufferLine += tmp;
 		  }
-		  strcat(bufferOfOneLine,showHex);
 		}
-	   strcat(res,bufferOfOneLine);
-	   strcat(res,"\n");
-	   modelListener->newtext(res);
+	   res += bufferLine + "\n";
+	   modelListener->newtext(res.c_str());
 	}
-
 
 }
